@@ -1,6 +1,6 @@
 # Copy und Clone
 
-Schlagwörter: copy, clone, kopieren, duplizieren, trait, derive, integer, stack
+Schlagwörter: copy, clone, kopieren, duplizieren, trait, derive, integer, i32, stack
 Quelle: The Rust Programming Language, Kapitel 4.1 „Stack-Only Data: Copy“ (https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html#stack-only-data-copy) und Dokumentation des Traits `Clone` (https://doc.rust-lang.org/std/clone/trait.Clone.html)
 Aktualisierungsstand: 2026-12-08
 

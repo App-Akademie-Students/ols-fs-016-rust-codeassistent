@@ -36,7 +36,7 @@ Die erste Version nutzt bewusst eine einfache Schlagwortsuche, keine semantische
 
 **Bibliotheken** (Stand: Gerüst)
 
-- Backend: bisher keine Crates in `backend/Cargo.toml`
+- Backend: `ureq` 2 (blockierender HTTP-Client, Feature `json`) für den Ollama-Aufruf, `serde` und `serde_json` für JSON
 - Frontend (Dev): `typescript` ^7.0.2, `vite` ^8.4.2
 
 ## Wichtige Kommandos
@@ -46,7 +46,7 @@ Backend (im Ordner `backend/`):
 ```bash
 cargo run      # Anwendung starten
 cargo build    # kompilieren
-cargo test     # Tests ausführen
+cargo test     # Tests ausführen (der Ollama-Client wird mit einem simulierten Server getestet, Ollama muss dafür nicht laufen)
 cargo check    # schnelle Prüfung ohne Build
 ```
 
@@ -68,4 +68,4 @@ ollama serve           # Server starten (Standard: http://localhost:11434)
 
 ## Stand
 
-Verzeichnisgerüst, Projektinitialisierung, Dokumentation und Kursnotizen sind vorhanden. Server, Schlagwortsuche, Prompt-Aufbau, Ollama-Anbindung und Frontend-Oberfläche sind noch umzusetzen.
+Vorhanden: Verzeichnisgerüst, Projektinitialisierung, Dokumentation, Kursnotizen, Schlagwortsuche (`retrieval.rs`), Prompt-Aufbau (`context.rs`) und Ollama-Client für `/api/chat` ohne Streaming (`ollama.rs`, bisher nur gegen einen simulierten Server getestet). Die Module sind noch nicht verbunden: `main.rs` gibt nur eine Zeile aus. Noch umzusetzen: Ablaufsteuerung (`assistant.rs`), HTTP-Server (`api.rs`) und Frontend-Oberfläche.

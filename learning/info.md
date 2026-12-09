@@ -18,14 +18,14 @@ Bei einer ergänzenden Zwischenfrage ist es für die Zurordnung gut, wenn diese 
 Zu D0... beginnen.
 | Schritt | Aufgabe | Ergebnis bzw. Abnahmekriterium | Stand |
 |---|---|---|---|
-| D00 | Projektgerüst anlegen | Verzeichnisstruktur und leere Dateien für den Rust-Codeassistenten sind angelegt. | Angelegt, Abnahme offen |
+| D00 | Projektgerüst anlegen | Verzeichnisstruktur und leere Dateien für den Rust-Codeassistenten sind angelegt. | Geprüft |
 | D01 | Git und Cargo einrichten | `cargo run` gibt „Rust-Codeassistent“ aus. Git-Status geprüft. | Geprüft |
 | D02 | Frontend mit Vite und TypeScript einrichten | Das Frontend-Gerüst lässt sich mit `npm run build` bauen. | Geprüft |
 | D03 | Anforderungen und Architektur dokumentieren | `docs/requirements.md` und `docs/architecture.md` beschreiben Projektziel, Aufbau und Zuständigkeiten. | Geprüft |
-| D04 | Fachlichen Kontext erstellen | Vier Rust-Kursnotizen enthalten Erklärung, Beispiel, Schlagwörter und Quelle. `answer-instructions.md` enthält die Antwortregeln. | Umgesetzt |
-| D05 | Kursnotizen laden und durchsuchen | `models.rs` definiert `CourseNote`. `retrieval.rs` lädt die Notizen und wählt anhand der Frage passende Treffer aus. |Geplant|
-| D06 | Modellnachrichten zusammenstellen | `context.rs` bildet die Systemnachricht aus den Antwortregeln und die Nutzernachricht aus Frage und Treffern. Beide Fälle sind getestet – mit und ohne Treffer. |Geplant|
-| D07 | Ollama-Client implementieren | `ollama.rs` sendet beide Nachrichten an `/api/chat` und liest den Antworttext. Ein simulierter Server prüft Anfrage und Fehlerfälle. | Geplant |
+| D04 | Fachlichen Kontext erstellen | Vier Rust-Kursnotizen enthalten Erklärung, Beispiel, Schlagwörter und Quelle. `answer-instructions.md` enthält die Antwortregeln. | Geprüft |
+| D05 | Kursnotizen laden und durchsuchen | `models.rs` definiert `CourseNote`. `retrieval.rs` lädt die Notizen und wählt anhand der Frage passende Treffer aus. | Geprüft |
+| D06 | Modellnachrichten zusammenstellen | `context.rs` bildet die Systemnachricht aus den Antwortregeln und die Nutzernachricht aus Frage und Treffern. Beide Fälle sind getestet – mit und ohne Treffer. | Geprüft |
+| D07 | Ollama-Client implementieren | `ollama.rs` sendet beide Nachrichten an `/api/chat` und liest den Antworttext. Ein simulierter Server prüft Anfrage und Fehlerfälle. | Geprüft |
 | D08 | Anfrageablauf verbinden | `assistant.rs` verbindet Suche, Nachrichtenaufbau und Modellaufruf. Der Test mit simuliertem Ollama liefert Antworttext und verwendete Quellen. | Geplant |
 | D09 | HTTP-Endpunkt bereitstellen | `api.rs` nimmt eine Frage entgegen und liefert Antworttext und Quellen als JSON. | Geplant |
 | D10 | Frontend anbinden | Im Browser lässt sich eine Frage absenden. Antwort und Quellen werden angezeigt. Ollama wird für die Prüfung noch simuliert. | Geplant |
