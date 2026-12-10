@@ -8,6 +8,7 @@ frontend/dist/
 # Umgebung und Geheimnisse
 .env
 .env.*
+!.env.example
 
 # Editor und System
 .vscode/

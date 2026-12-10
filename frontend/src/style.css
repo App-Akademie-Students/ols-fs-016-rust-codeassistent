@@ -1,1 +1,21 @@
-/* Styles folgen in späteren Läufen */
+body {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0.5rem 0;
+  font: inherit;
+}
+
+#answer {
+  white-space: pre-wrap;
+}
+
+#error {
+  color: #b00020;
+}

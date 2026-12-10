@@ -1,5 +1,7 @@
 //! Gemeinsame Datentypen. Enthält keine Logik für HTTP oder Ollama.
 
+use serde::Serialize;
+
 /// Eine Kursnotiz aus `backend/context/notes/`.
 #[derive(Debug, Clone, PartialEq)]
 pub struct CourseNote {
@@ -15,4 +17,20 @@ pub struct CourseNote {
     pub updated: String,
     /// Vollständiger Markdown-Text der Notiz
     pub content: String,
+}
+
+/// Quellenangabe einer für die Antwort ausgewählten Notiz.
+#[derive(Debug, Clone, PartialEq, Serialize)]
+pub struct Source {
+    pub file: String,
+    pub title: String,
+    pub source: String,
+    pub updated: String,
+}
+
+/// Antworttext des Modells und die Quellen der ausgewählten Notizen.
+#[derive(Debug, Clone, PartialEq, Serialize)]
+pub struct Answer {
+    pub text: String,
+    pub sources: Vec<Source>,
 }

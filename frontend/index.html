@@ -7,6 +7,20 @@
   </head>
   <body>
     <h1>Rust-Codeassistent</h1>
+    <form id="ask-form">
+      <label for="question">Deine Frage zu Rust</label>
+      <textarea id="question" name="question" rows="3"></textarea>
+      <button id="submit" type="submit">Fragen</button>
+    </form>
+    <p id="loading" role="status" hidden>Antwort wird erstellt …</p>
+    <p id="error" role="alert" hidden></p>
+    <section id="result" hidden>
+      <h2>Antwort</h2>
+      <div id="answer"></div>
+      <h2>Quellen</h2>
+      <ul id="sources"></ul>
+      <p id="no-sources">Keine passenden Kursnotizen gefunden.</p>
+    </section>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

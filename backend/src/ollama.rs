@@ -92,14 +92,14 @@ impl OllamaClient {
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use super::*;
     use std::io::{Read, Write};
     use std::net::TcpListener;
     use std::thread;
 
     /// Simulierter Server: beantwortet genau eine Anfrage und liefert die Anfrage zurück.
-    fn mock_server(status_line: &'static str, body: &'static str) -> (String, thread::JoinHandle<String>) {
+    pub(crate) fn mock_server(status_line: &'static str, body: &'static str) -> (String, thread::JoinHandle<String>) {
         let listener = TcpListener::bind("127.0.0.1:0").unwrap();
         let url = format!("http://{}", listener.local_addr().unwrap());
         let handle = thread::spawn(move || {
