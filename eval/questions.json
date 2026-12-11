@@ -1,0 +1,35 @@
+{
+  "status": "freigegeben am 2026-12-11",
+  "questions": [
+    {
+      "id": "F1",
+      "question": "Was passiert mit einem `String` nach einem Move?",
+      "expected_sources": ["ownership.md"],
+      "expected_facts": "Der Besitz wandert zur neuen Variable, die alte ist nicht mehr nutzbar. Beim Move selbst wird der Wert nicht freigegeben."
+    },
+    {
+      "id": "F2",
+      "question": "Welche Regeln gelten für eine `&mut`-Referenz?",
+      "expected_sources": ["references.md"],
+      "expected_facts": "Genau eine veränderliche Referenz zur selben Zeit, dann keine unveränderliche; sie muss auf einen gültigen Wert zeigen und darf den Besitzer nicht überleben."
+    },
+    {
+      "id": "F3",
+      "question": "Warum bleibt ein `i32` nach der Zuweisung an eine andere Variable nutzbar?",
+      "expected_sources": ["copy.md"],
+      "expected_facts": "`i32` hat den Trait `Copy` und wird bei der Zuweisung bitweise kopiert, nicht verschoben."
+    },
+    {
+      "id": "F4",
+      "question": "Was macht der ?-Operator bei einem `Err` in einem `Result`?",
+      "expected_sources": ["option-result.md"],
+      "expected_facts": "Er gibt das `Err` direkt an den Aufrufer zurück; die Funktion braucht einen passenden Rückgabetyp."
+    },
+    {
+      "id": "F5",
+      "question": "Wie funktionieren asynchrone Streams?",
+      "expected_sources": [],
+      "expected_facts": "Hinweis, dass die Kursnotizen dazu nichts enthalten; kein ergänztes Wissen, keine Quellen."
+    }
+  ]
+}
